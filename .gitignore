@@ -1,0 +1,80 @@
+# =========================
+# JAVA / MAVEN
+# =========================
+target/
+*.class
+*.jar
+*.war
+*.ear
+*.log
+
+# Maven wrapper
+.mvn/
+mvnw
+mvnw.cmd
+
+# =========================
+# IDEs (VS Code / IntelliJ / Eclipse)
+# =========================
+.vscode/
+.idea/
+*.iml
+*.ipr
+*.iws
+.settings/
+.classpath
+.project
+
+# =========================
+# TEST REPORTS (EXTENT / SUREFIRE)
+# =========================
+target/surefire-reports/
+target/failsafe-reports/
+target/reports/
+target/extent-reports/
+target/report.html
+
+# =========================
+# SCREENSHOTS (YOUR FRAMEWORK)
+# =========================
+target/screenshots/
+screenshots/
+*.png
+*.jpg
+*.jpeg
+
+# =========================
+# ENV / CONFIG (SENSITIVE DATA)
+# =========================
+.env
+*.env
+config-local.properties
+application-local.properties
+
+# =========================
+# LOG FILES
+# =========================
+logs/
+*.log
+
+# =========================
+# OS FILES
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# SELENIUM / GRID ARTIFACTS
+# =========================
+selenium-debug.log
+
+# =========================
+# BACKUP FILES
+# =========================
+*.bak
+*.tmp
+
+# =========================
+# NODE (only if VSCode plugins add noise)
+# =========================
+node_modules/
